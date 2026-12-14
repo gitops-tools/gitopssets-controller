@@ -53,8 +53,8 @@ github.com/fluxcd/cli-utils v1.5.0 h1:P1q+00JMvj5h9p6NJWX7f3a+LefsBnTpfTr60F1qHq
 github.com/fluxcd/cli-utils v1.5.0/go.mod h1:T0mmJRC9LZ6hSOzT4jU4cXYbFItFc+bpVLlkwIDb80c=
 github.com/fluxcd/image-reflector-controller/api v1.3.1 h1:hi4UnJuAyWccCjxs8o4ZQx5feeX0a/eUJKlfJjDDW4c=
 github.com/fluxcd/image-reflector-controller/api v1.3.1/go.mod h1:QNc5i2Wiw+qUHJ3cBMtTn0yqx8G9v8kLvjistjDqE+0=
-github.com/fluxcd/kustomize-controller/api v1.10.2 h1:tj4mU/3uUBzVxxx4zi95fxs8x2BhEUQkFNOKNRrxn08=
-github.com/fluxcd/kustomize-controller/api v1.10.2/go.mod h1:hSq1/80SS0106LhfGr2fe/+P8MgCfBQ82EocC6Su/Ms=
+github.com/fluxcd/kustomize-controller/api v1.10.3 h1:5+jkOIWpLePUhWEGHoRoxPZZPYeDICIiO6AaGEOwCMU=
+github.com/fluxcd/kustomize-controller/api v1.10.3/go.mod h1:hSq1/80SS0106LhfGr2fe/+P8MgCfBQ82EocC6Su/Ms=
 github.com/fluxcd/pkg/apis/acl v0.12.0 h1:UWpZDqKxpKDW38wdXIMHV8Uv3POPu2vUrra0JH1frH0=
 github.com/fluxcd/pkg/apis/acl v0.12.0/go.mod h1:PJrGIu5Bw/6/siO95uhS+pi5oKSU+gVJqHqsPHb8Kok=
 github.com/fluxcd/pkg/apis/event v0.33.0 h1:I/rdwObdhX8uisko6TnV7lKXLrl7ST7EB0oBo5Bzzi8=
